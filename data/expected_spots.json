@@ -1,0 +1,725 @@
+{
+"real_thermal_plate_A.png": [
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "middle left",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+261,
+441,
+329,
+527
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+621,
+301,
+689,
+387
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+347,
+572,
+415,
+658
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+423,
+441,
+491,
+527
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "middle right",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+735,
+318,
+776,
+370
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 4% of the picture width",
+"box": [
+351,
+315,
+404,
+382
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "upper centre",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+621,
+165,
+689,
+251
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "upper centre",
+"evidence": "Hotter than the area right around it, about 4% of the picture width",
+"box": [
+502,
+175,
+555,
+241
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 4% of the picture width",
+"box": [
+571,
+446,
+624,
+513
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "middle right",
+"evidence": "Hotter than the area right around it, about 4% of the picture width",
+"box": [
+725,
+446,
+778,
+513
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "lower left",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+283,
+731,
+314,
+771
+]
+},
+{
+"sign": "hot spot",
+"certainty": "possible",
+"place": "lower right",
+"evidence": "Hotter than the area right around it, about 2% of the picture width",
+"box": [
+696,
+727,
+721,
+758
+]
+}
+],
+"real_thermal_plate_A_view2.png": [
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+621,
+301,
+689,
+387
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Colder than the area right around it, about 3% of the picture width",
+"box": [
+581,
+460,
+613,
+500
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+423,
+441,
+491,
+527
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "upper centre",
+"evidence": "Colder than the area right around it, about 3% of the picture width",
+"box": [
+513,
+193,
+545,
+233
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "middle right",
+"evidence": "Colder than the area right around it, about 3% of the picture width",
+"box": [
+743,
+324,
+775,
+364
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "middle left",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+274,
+458,
+315,
+510
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 4% of the picture width",
+"box": [
+351,
+315,
+404,
+382
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "middle right",
+"evidence": "Hotter than the area right around it, about 4% of the picture width",
+"box": [
+729,
+446,
+782,
+513
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "upper right",
+"evidence": "Hotter than the area right around it, about 4% of the picture width",
+"box": [
+729,
+175,
+782,
+241
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 2% of the picture width",
+"box": [
+372,
+603,
+391,
+627
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "upper centre",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+621,
+165,
+689,
+251
+]
+},
+{
+"sign": "cold spot",
+"certainty": "possible",
+"place": "lower centre",
+"evidence": "Colder than the area right around it, about 2% of the picture width",
+"box": [
+373,
+731,
+397,
+762
+]
+},
+{
+"sign": "hot spot",
+"certainty": "possible",
+"place": "lower left",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+278,
+725,
+319,
+777
+]
+},
+{
+"sign": "hot spot",
+"certainty": "possible",
+"place": "lower right",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+688,
+721,
+729,
+772
+]
+}
+],
+"real_thermal_plate_B.png": [
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "middle right",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+682,
+439,
+750,
+525
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+628,
+304,
+696,
+390
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "lower centre",
+"evidence": "Hotter than the area right around it, about 4% of the picture width",
+"box": [
+362,
+715,
+415,
+781
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+426,
+309,
+495,
+394
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Colder than the area right around it, about 3% of the picture width",
+"box": [
+516,
+331,
+548,
+371
+]
+},
+{
+"sign": "hot spot",
+"certainty": "possible",
+"place": "middle right",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+739,
+331,
+771,
+371
+]
+}
+],
+"thermal_cfrp_panel_view1.png": [
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "upper right",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+755,
+138,
+823,
+195
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "upper centre",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+569,
+149,
+610,
+183
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "lower right",
+"evidence": "Hotter than the area right around it, about 2% of the picture width",
+"box": [
+934,
+970,
+959,
+990
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "upper right",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+755,
+262,
+823,
+319
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "upper centre",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+368,
+166,
+400,
+193
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "lower left",
+"evidence": "Colder than the area right around it, about 6% of the picture width",
+"box": [
+158,
+796,
+226,
+853
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "upper left",
+"evidence": "Colder than the area right around it, about 3% of the picture width",
+"box": [
+169,
+267,
+210,
+301
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "middle left",
+"evidence": "Colder than the area right around it, about 3% of the picture width",
+"box": [
+171,
+420,
+213,
+454
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Colder than the area right around it, about 4% of the picture width",
+"box": [
+571,
+410,
+624,
+454
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Colder than the area right around it, about 3% of the picture width",
+"box": [
+381,
+417,
+413,
+443
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "upper centre",
+"evidence": "Hotter than the area right around it, about 2% of the picture width",
+"box": [
+577,
+276,
+602,
+296
+]
+}
+],
+"thermal_cfrp_panel_view2.png": [
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "lower left",
+"evidence": "Colder than the area right around it, about 6% of the picture width",
+"box": [
+169,
+773,
+237,
+838
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "lower centre",
+"evidence": "Colder than the area right around it, about 3% of the picture width",
+"box": [
+381,
+789,
+422,
+828
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "middle left",
+"evidence": "Colder than the area right around it, about 6% of the picture width",
+"box": [
+169,
+632,
+237,
+698
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "lower centre",
+"evidence": "Colder than the area right around it, about 3% of the picture width",
+"box": [
+588,
+783,
+620,
+813
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "lower right",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+784,
+661,
+825,
+700
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "upper right",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+779,
+21,
+847,
+86
+]
+},
+{
+"sign": "cold spot",
+"certainty": "clear",
+"place": "lower centre",
+"evidence": "Colder than the area right around it, about 3% of the picture width",
+"box": [
+381,
+650,
+422,
+690
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "middle right",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+782,
+484,
+823,
+523
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+586,
+494,
+618,
+524
+]
+}
+],
+"thermal_cfrp_lightning_40kV.png": [
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "centre",
+"evidence": "Hotter than the area right around it, about 26% of the picture width",
+"box": [
+311,
+359,
+623,
+673
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "upper centre",
+"evidence": "Hotter than the area right around it, about 6% of the picture width",
+"box": [
+413,
+249,
+481,
+317
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "lower centre",
+"evidence": "Hotter than the area right around it, about 3% of the picture width",
+"box": [
+449,
+890,
+481,
+922
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "lower centre",
+"evidence": "Hotter than the area right around it, about 2% of the picture width",
+"box": [
+422,
+868,
+441,
+887
+]
+},
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "lower centre",
+"evidence": "Hotter than the area right around it, about 2% of the picture width",
+"box": [
+491,
+880,
+511,
+899
+]
+},
+{
+"sign": "hot spot",
+"certainty": "possible",
+"place": "middle right",
+"evidence": "Hotter than the area right around it, about 2% of the picture width",
+"box": [
+708,
+512,
+733,
+537
+]
+}
+],
+"simulated_thermal_hotspot.png": [
+{
+"sign": "hot spot",
+"certainty": "clear",
+"place": "middle right",
+"evidence": "Hotter than the area right around it, about 16% of the picture width",
+"box": [
+578,
+229,
+766,
+479
+]
+}
+],
+"simulated_thermal_clean.png": []
+}
